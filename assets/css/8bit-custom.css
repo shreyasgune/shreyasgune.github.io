@@ -1,165 +1,462 @@
 /* =========================================================
-   8-bit Portfolio Theme – Readable + Badges + Dark Mode
+   Shreyas Gune – Portal theme
+   Dark by default. Light mode via html[data-theme="light"].
    ========================================================= */
 
 /* -------------------------
-   COLOR VARIABLES
+   COLOR TOKENS (DARK – DEFAULT)
 -------------------------- */
 :root {
-    --8bit-primary: #2d5016;
-    --8bit-secondary: #8bbc0f;
-    --8bit-bg: #ffffff;
-    --8bit-text: #000000;
+    color-scheme: dark;
 
-    --badge-new: #00aa00;
+    --bg: #0d1117;
+    --bg-glow: #14261a;
+    --surface: #161b22;
+    --surface-2: #1b2330;
+
+    --text: #e6edf3;
+    --text-muted: #9aa7b2;
+
+    --heading: #b7e64b;
+    --accent: #8bbc0f;
+    --accent-strong: #c7f24f;
+    --accent-soft: rgba(139, 188, 15, 0.12);
+    --on-accent: #0b1207;
+    --border-soft: rgba(139, 188, 15, 0.32);
+    --shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    --shadow-soft: 0 6px 16px rgba(0, 0, 0, 0.30);
+
+    /* legacy variable names still used by inline styles in index.md */
+    --8bit-primary: var(--heading);
+    --8bit-secondary: var(--accent);
+    --8bit-bg: var(--bg);
+    --8bit-text: var(--text);
+
+    /* status badges */
+    --badge-new: #2ea043;
     --badge-active: #8bbc0f;
     --badge-coming: #b58900;
-}
 
-/* Dark mode overrides */
-#dark-toggle:checked ~ * {
-    --8bit-bg: #121212;
-    --8bit-text: #e0e0e0;
+    /* type */
+    --font-display: 'Press Start 2P', ui-monospace, 'Courier New', monospace;
+    --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', monospace;
 }
 
 /* -------------------------
-   BASE TYPOGRAPHY
+   COLOR TOKENS (LIGHT)
 -------------------------- */
+html[data-theme="light"] {
+    color-scheme: light;
+
+    --bg: #ffffff;
+    --bg-glow: #f3faea;
+    --surface: #fbfdf7;
+    --surface-2: #f1f7e7;
+
+    --text: #14181c;
+    --text-muted: #5a6470;
+
+    --heading: #23400f;
+    --accent: #2d5016;
+    --accent-strong: #1d3a0b;
+    --accent-soft: rgba(45, 80, 22, 0.08);
+    --on-accent: #ffffff;
+    --border-soft: rgba(45, 80, 22, 0.28);
+    --shadow: 0 20px 45px rgba(23, 43, 8, 0.10);
+    --shadow-soft: 0 6px 16px rgba(23, 43, 8, 0.08);
+
+    --badge-new: #1a7f37;
+    --badge-active: #5c8108;
+    --badge-coming: #8a6400;
+}
+
+/* -------------------------
+   BASE
+-------------------------- */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
 body {
-    background-color: var(--8bit-bg);
-    color: var(--8bit-text);
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 1rem;
-    line-height: 1.75;
     margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    background-image: radial-gradient(1100px 520px at 50% -12%, var(--bg-glow) 0%, transparent 65%);
+    background-repeat: no-repeat;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
 }
 
 /* -------------------------
-   CONTAINER
+   PAGE FRAME
 -------------------------- */
-.container {
-    background-color: rgba(0,0,0,0.03);
-    border: 4px solid var(--8bit-primary);
-    padding: 2rem;
-    margin: 1rem auto;
-    max-width: 900px;
+.main-container {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 4.25rem 1.25rem 2.5rem;
+}
+
+.nes-container,
+.nes-container.is-rounded {
+    position: relative;
+    background-color: transparent;
+    color: var(--text);
+    border: 1px solid var(--border-soft);
+    border-image: none;
+    border-radius: 14px;
+    padding: 1.5rem 1.75rem;
+    margin: 0 0 1.25rem;
+}
+
+.page-shell {
+    background-color: var(--surface);
+    border: 3px solid var(--border-soft);
+    border-radius: 20px;
+    padding: 2rem 2rem 2.5rem;
+    margin: 0;
+    box-shadow: var(--shadow);
+}
+
+/* tighten first/last children inside cards */
+.nes-container > h2:first-child,
+.nes-container > h3:first-child,
+.nes-container > h4:first-child {
+    margin-top: 0;
+}
+
+.nes-container > p:last-child,
+.nes-container > ul:last-child,
+.nes-container > .project-section:last-child {
+    margin-bottom: 0;
 }
 
 /* -------------------------
-   HEADINGS – 8-BIT
+   TYPOGRAPHY
 -------------------------- */
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Press Start 2P', cursive;
-    color: var(--8bit-primary);
-    text-shadow: 2px 2px 0 var(--8bit-secondary);
-    margin: 1.5rem 0 1rem;
+    font-family: var(--font-display);
+    color: var(--heading);
+    line-height: 1.55;
+    letter-spacing: 0.01em;
+    text-shadow: none;
+    margin: 2.25rem 0 1rem;
+    overflow-wrap: anywhere;
 }
 
 h1 {
-    font-size: 2rem;
-    border-bottom: 3px solid var(--8bit-primary);
-    padding-bottom: 0.5rem;
+    font-size: 1.05rem;
+    border-bottom: 2px solid var(--border-soft);
+    padding-bottom: 0.85rem;
 }
 
-h2 { font-size: 1.4rem; }
-h3 { font-size: 1rem; }
+h2 { font-size: 0.92rem; }
+h3 { font-size: 0.8rem; margin-top: 1.25rem; }
+h4 { font-size: 0.7rem; color: var(--accent-strong); margin-top: 1.25rem; }
+h5, h6 { font-size: 0.65rem; }
 
-/* -------------------------
-   PARAGRAPHS – READABLE
--------------------------- */
-p, ul, ol {
-    font-family: Georgia, serif;
+p, li {
+    font-family: var(--font-body);
     font-size: 1rem;
-    line-height: 1.8;
+    line-height: 1.75;
 }
+
+p { margin: 0 0 1rem; }
+
+ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
+li { margin: 0.35rem 0; }
+
+strong { font-weight: 700; }
+small { font-size: 0.85rem; }
 
 /* -------------------------
    LINKS
 -------------------------- */
 a {
-    color: var(--8bit-primary);
+    color: var(--accent-strong);
     text-decoration: none;
-    border-bottom: 2px solid var(--8bit-secondary);
+    border-bottom: 1px solid var(--border-soft);
+    transition: color .15s ease, background-color .15s ease, border-color .15s ease;
 }
 
 a:hover {
-    background-color: rgba(139,188,15,0.2);
+    color: var(--heading);
+    background-color: var(--accent-soft);
+    border-bottom-color: var(--accent);
 }
 
 /* -------------------------
    BUTTONS – NES STYLE
 -------------------------- */
 .nes-btn {
-    font-family: 'Press Start 2P', cursive;
-    background-color: var(--8bit-primary);
-    color: #fff;
-    border: 4px outset #dfdfdf;
-    padding: 0.75rem 1.5rem;
-    font-size: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-display);
+    font-size: 0.6rem;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    padding: 0.8rem 1.1rem;
+    border: 2px solid var(--accent);
+    border-image: none;
+    border-radius: 10px;
+    background-color: var(--accent);
+    color: var(--on-accent);
     cursor: pointer;
-    box-shadow: inset -4px -4px #1a1a1a,
-                inset 4px 4px #dfdfdf;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+    transition: transform .12s ease, background-color .12s ease,
+                border-color .12s ease, box-shadow .12s ease;
 }
 
-.nes-btn:hover {
-    background-color: var(--8bit-secondary);
-    color: #000;
+.nes-btn::after { display: none; } /* drop NES.css inner bevel overlay */
+
+.nes-btn.is-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.nes-btn:hover,
+.nes-btn.is-primary:hover {
+    background-color: var(--accent-strong);
+    border-color: var(--accent-strong);
+    color: var(--on-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+}
+
+.nes-btn:active,
+.nes-btn.is-primary:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
 }
 
 /* -------------------------
-   SOCIAL LINKS – 8-BIT UI
+   HERO / HEADER BLOCK
+-------------------------- */
+.hero {
+    text-align: center;
+    padding: 0.25rem 0 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--border-soft);
+}
+
+.hero-gif {
+    width: 130px;
+    height: auto;
+    image-rendering: pixelated;
+    border-radius: 6px;
+}
+
+.hero h1.hero-name {
+    font-family: var(--font-display);
+    font-size: 1.55rem;
+    line-height: 1.55;
+    letter-spacing: 0.02em;
+    color: var(--heading);
+    border-bottom: none;
+    padding: 0;
+    margin: 0.9rem 0 1.1rem;
+    text-shadow: 0 0 22px rgba(139, 188, 15, 0.45);
+}
+
+/* the neon glow only reads well on the dark background */
+html[data-theme="light"] .hero h1.hero-name {
+    text-shadow: none;
+}
+
+.hero-tagline {
+    font-family: var(--font-display);
+    font-size: 0.64rem;
+    line-height: 1.9;
+    letter-spacing: 0.06em;
+    color: var(--accent-strong);
+    margin: 0 0 0.9rem;
+}
+
+.hero-summary {
+    max-width: 44rem;
+    margin: 0 auto 1.6rem;
+    color: var(--text-muted);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.hero-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.2;
+    padding: 0.7rem 1.15rem;
+    border: 2px solid var(--border-soft);
+    border-radius: 12px;
+    background-color: var(--surface-2);
+    color: var(--text);
+    box-shadow: var(--shadow-soft);
+    transition: transform .12s ease, border-color .12s ease,
+                background-color .12s ease, color .12s ease;
+}
+
+.hero-actions a:hover {
+    background-color: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--heading);
+    transform: translateY(-2px);
+}
+
+.hero-actions a.is-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.hero-actions a.is-primary:hover {
+    background-color: var(--accent-strong);
+    border-color: var(--accent-strong);
+    color: var(--on-accent);
+}
+
+.hero-actions svg {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 auto;
+}
+
+.hero-actions svg.icon-solid { fill: currentColor; }
+
+/* -------------------------
+   SOCIAL LINKS
 -------------------------- */
 .social-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 0.75rem;
 }
 
 .social-links a {
-    font-family: 'Press Start 2P', cursive;
-    font-size: 0.7rem;
-    padding: 0.5rem;
-    border: 2px solid var(--8bit-secondary);
-    display: flex;
+    display: inline-flex;
     align-items: center;
+    gap: 0.55rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+    border: 2px solid var(--border-soft);
+    border-radius: 12px;
+    background-color: var(--surface-2);
+    color: var(--text);
+    transition: transform .12s ease, border-color .12s ease,
+                background-color .12s ease, color .12s ease;
+}
+
+.social-links a:hover {
+    background-color: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--heading);
+    transform: translateY(-2px);
+}
+
+.social-links svg {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 auto;
+}
+
+/* vertical variant (music / band links) */
+.social-links.is-column {
+    flex-direction: column;
+    align-items: flex-start;
     gap: 0.5rem;
 }
 
+.social-links.is-column br { display: none; }
+
 /* -------------------------
-   PROJECT SECTIONS – 8-BIT UI
+   PROJECT GRIDS
 -------------------------- */
 .project-section {
-    border-left: 4px solid var(--8bit-secondary);
-    padding-left: 1rem;
-    margin: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 0.75rem;
+    border-left: none;
+    padding-left: 0;
+    margin: 1rem 0 0;
 }
 
 .project-item {
-    font-family: 'Press Start 2P', cursive;
-    font-size: 0.7rem;
-    line-height: 1.6;
-    background-color: rgba(139,188,15,0.1);
-    border: 1px solid var(--8bit-primary);
-    padding: 0.75rem;
-    margin: 0.75rem 0;
     position: relative;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    background-color: var(--surface-2);
+    border: 1px solid var(--border-soft);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    margin: 0;
+    transition: border-color .15s ease, transform .15s ease, background-color .15s ease;
+}
+
+.project-item:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.project-item a {
+    border-bottom-color: transparent;
+}
+
+.project-item a:hover {
+    background-color: transparent;
+    border-bottom-color: var(--accent);
+}
+
+/* inline "coming soon" green text – readable in both themes */
+.project-item span[style*="52b90e"] {
+    color: var(--accent-strong) !important;
+    font-weight: 600;
+}
+
+/* featured project blurbs */
+.project-note {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* leave room for the auto status badge */
+.project-item[data-status] {
+    padding-right: 3.5rem;
 }
 
 /* -------------------------
-   AUTOMATIC STATUS BADGES
+   STATUS BADGES
 -------------------------- */
 .project-item::after {
     position: absolute;
-    top: 6px;
-    right: 6px;
-    padding: 0.25rem 0.5rem;
-    font-size: 0.55rem;
-    font-family: 'Press Start 2P', cursive;
+    top: 8px;
+    right: 8px;
+    padding: 0.2rem 0.45rem;
+    font-family: var(--font-display);
+    font-size: 0.5rem;
+    line-height: 1.5;
+    border-radius: 6px;
     color: #fff;
-    border: 2px solid #fff;
+    border: 1px solid rgba(255, 255, 255, 0.55);
 }
 
-/* Explicit classes */
 .status-new::after {
     content: "NEW";
     background-color: var(--badge-new);
@@ -175,7 +472,6 @@ a:hover {
     background-color: var(--badge-coming);
 }
 
-/* Attribute-based auto badges */
 .project-item[data-status="new"]::after {
     content: "NEW";
     background-color: var(--badge-new);
@@ -191,121 +487,228 @@ a:hover {
     background-color: var(--badge-coming);
 }
 
+
+/* -------------------------
+   VARIANTS
+-------------------------- */
+.callout-recent {
+    border-color: var(--accent) !important;
+    background-color: var(--accent-soft) !important;
+}
+
+.nes-8bit {
+    border-style: dashed;
+}
+
+.nes-8bit ul {
+    padding-left: 1.2rem;
+}
+
+/* -------------------------
+   HIGHLIGHT STATS
+-------------------------- */
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.75rem;
+    margin: 1rem 0 0;
+}
+
+.stat {
+    background-color: var(--accent-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--heading);
+    margin-bottom: 0.4rem;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--text-muted);
+}
+
+/* -------------------------
+   EXPERIENCE SNAPSHOT
+-------------------------- */
+.job {
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px dashed var(--border-soft);
+}
+
+.job:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.job-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 0.15rem;
+}
+
+.job-title {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.job-period {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.job-org {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: 0 0 0.6rem;
+}
+
+.job ul {
+    margin: 0;
+}
+
+/* -------------------------
+   THEME TOGGLE
+-------------------------- */
+.theme-toggle {
+    position: fixed;
+    top: 1.1rem;
+    right: 1.1rem;
+    z-index: 50;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-display);
+    font-size: 0.55rem;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    padding: 0.65rem 0.85rem;
+    border: 2px solid var(--border-soft);
+    border-radius: 999px;
+    background-color: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    box-shadow: var(--shadow-soft);
+    transition: border-color .15s ease, color .15s ease, transform .12s ease;
+}
+
+.theme-toggle:hover {
+    border-color: var(--accent);
+    color: var(--heading);
+    transform: translateY(-1px);
+}
+
+.theme-icon {
+    width: 15px;
+    height: 15px;
+    flex: 0 0 auto;
+}
+
+.theme-icon-sun,
+.theme-icon-moon { display: none; }
+
+html[data-theme="dark"] .theme-icon-sun { display: block; }
+html[data-theme="light"] .theme-icon-moon { display: block; }
+
+.theme-toggle-label { display: none; }
+html[data-theme="dark"] .theme-toggle-label[data-for="dark"] { display: inline; }
+html[data-theme="light"] .theme-toggle-label[data-for="light"] { display: inline; }
+
 /* -------------------------
    BLOCKQUOTES & CODE
 -------------------------- */
 blockquote {
-    font-family: 'VT323', monospace;
-    font-size: 1.15rem;
-    background-color: rgba(0,0,0,0.05);
-    padding: 1rem 1.5rem;
-    border-left: 5px solid var(--8bit-primary);
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    background-color: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    margin: 1.25rem 0;
+    padding: 1rem 1.25rem;
 }
 
 code {
-    font-family: 'Courier New', monospace;
-    background-color: rgba(0,0,0,0.6);
-    color: #00ff00;
-    padding: 0.25rem 0.5rem;
-}
-
-/* -------------------------
-   DARK MODE TOGGLE BUTTON
--------------------------- */
-.dark-toggle {
-    font-family: 'Press Start 2P', cursive;
-    font-size: 0.6rem;
-    cursor: pointer;
-    display: inline-block;
-    margin-bottom: 1rem;
-    padding: 0.4rem 0.6rem;
-    border: 2px solid var(--8bit-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background-color: var(--surface-2);
+    color: var(--accent-strong);
+    padding: 0.15rem 0.4rem;
+    border-radius: 6px;
 }
 
 /* -------------------------
    FOOTER
 -------------------------- */
 .site-footer {
+    max-width: 940px;
+    margin: 0 auto 3rem;
+    padding: 1.5rem 1.25rem 0;
     text-align: center;
-    font-size: 0.75rem;
-    border-top: 3px solid var(--8bit-secondary);
-    margin-top: 3rem;
-    padding-top: 1rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    border-top: 2px solid var(--border-soft);
 }
+
+.site-footer a { border-bottom-color: transparent; }
 
 /* -------------------------
    RESPONSIVE
 -------------------------- */
-@media (max-width: 768px) {
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
+@media (max-width: 720px) {
+    .main-container { padding: 4rem 1rem 2.5rem; }
+
+    .page-shell {
+        padding: 1.5rem 1.1rem 1.75rem;
+        border-radius: 16px;
+    }
+
+    .nes-container,
+    .nes-container.is-rounded { padding: 1.15rem 1.1rem; }
+
+    .hero h1.hero-name { font-size: 1.15rem; }
+    .hero-tagline { font-size: 0.55rem; letter-spacing: 0.03em; }
+
+    h1 { font-size: 0.95rem; }
+    h2 { font-size: 0.82rem; }
+    h3 { font-size: 0.72rem; }
+
+    .project-section { grid-template-columns: 1fr; }
+
+    .hero-actions a,
+    .social-links a { width: 100%; justify-content: center; }
+
+    .theme-toggle { padding: 0.6rem; }
+    .theme-toggle-label { display: none !important; }
 }
 
+/* -------------------------
+   REDUCED MOTION
+-------------------------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
 
-.edu-8bit {
-    font-family: 'Press Start 2P', cursive;
+    html { scroll-behavior: auto; }
 }
 
-.edu-8bit p {
-    font-size: 0.65rem;
-    line-height: 1.8;
-}
-
-.edu-8bit strong {
-    font-weight: normal; /* Press Start 2P has no real bold */
-}
-
-/* =========================================================
-   FORCE 8-BIT FONT FOR SPECIFIC NES CONTAINERS
-   ========================================================= */
-
-.nes-8bit,
-.nes-8bit p,
-.nes-8bit ul,
-.nes-8bit ol,
-.nes-8bit li,
-.nes-8bit a,
-.nes-8bit strong,
-.nes-8bit span {
-    font-family: 'Press Start 2P', cursive !important;
-}
-
-.nes-8bit p,
-.nes-8bit li {
-    font-size: 0.65rem !important;
-    line-height: 1.7;
-}
-
-.nes-8bit ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-.nes-8bit li {
-    margin: 0.75rem 0;
-}
-
-.nes-8bit strong {
-    font-weight: normal; /* Press Start 2P has no true bold */
-}
-
-.nes-8bit a {
-    border-bottom: 2px solid var(--8bit-secondary);
-}
-
-.main-container {
-  max-width: 900px;
-  margin: 2rem auto;
-  padding: 1rem;
-}
-
-.site-footer {
-  max-width: 900px;
-  margin: 2rem auto;
-  text-align: center;
-}
-
-/* Optional: better spacing between NES sections */
-.nes-container {
-  margin-bottom: 1.5rem;
-}
