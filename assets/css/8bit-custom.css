@@ -327,6 +327,19 @@ html[data-theme="light"] .hero h1.hero-name {
     color: var(--on-accent);
 }
 
+/* the headline link in the hero (game-triage) gets a little extra glow */
+.hero-actions a.is-feature-link {
+    font-family: var(--font-display);
+    font-size: 0.62rem;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    box-shadow: 0 0 22px rgba(139, 188, 15, 0.40);
+}
+
+.hero-actions a.is-feature-link:hover {
+    box-shadow: 0 0 26px rgba(139, 188, 15, 0.55);
+}
+
 .hero-actions svg {
     width: 18px;
     height: 18px;
@@ -441,6 +454,30 @@ html[data-theme="light"] .hero h1.hero-name {
     padding-right: 3.5rem;
 }
 
+/* headline project (game-triage) spans the whole grid row */
+.project-item.is-feature {
+    grid-column: 1 / -1;
+    padding: 1.15rem 1.35rem;
+    border: 2px solid var(--accent);
+    background-color: var(--accent-soft);
+}
+
+.project-item.is-feature a {
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    line-height: 1.7;
+    color: var(--heading);
+}
+
+.project-tags {
+    display: block;
+    margin-top: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
 /* -------------------------
    STATUS BADGES
 -------------------------- */
@@ -539,49 +576,98 @@ html[data-theme="light"] .hero h1.hero-name {
 }
 
 /* -------------------------
-   EXPERIENCE SNAPSHOT
+   FRANCHISES I SUPPORT
 -------------------------- */
-.job {
-    padding-bottom: 1.25rem;
-    margin-bottom: 1.25rem;
+.franchise-block {
+    margin: 1.25rem 0 0;
+    padding: 1rem 1.15rem;
+    background-color: var(--accent-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: 12px;
+}
+
+.franchise-title {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.6rem;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    color: var(--heading);
+    margin-bottom: 0.9rem;
+}
+
+.franchise-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+    gap: 0.85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.franchise-list li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0;
+    text-align: center;
+}
+
+.franchise-list img {
+    height: 84px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.franchise-list span {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    line-height: 1.35;
+    color: var(--text);
+}
+
+.franchise-note {
+    margin: 0.9rem 0 0;
+}
+
+.franchise-note small {
+    color: var(--text-muted);
+}
+
+/* -------------------------
+   EDUCATION
+-------------------------- */
+.edu-item {
+    padding-bottom: 1.1rem;
+    margin-bottom: 1.1rem;
     border-bottom: 1px dashed var(--border-soft);
 }
 
-.job:last-child {
+.edu-item:last-child {
     padding-bottom: 0;
     margin-bottom: 0;
     border-bottom: none;
 }
 
-.job-head {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem 0.75rem;
-    align-items: baseline;
-    justify-content: space-between;
-    margin-bottom: 0.15rem;
+.edu-label {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.55rem;
+    line-height: 1.7;
+    letter-spacing: 0.03em;
+    color: var(--accent-strong);
 }
 
-.job-title {
-    font-weight: 700;
-    font-size: 1rem;
+.edu-item h3 {
+    margin: 0.5rem 0 0.3rem;
 }
 
-.job-period {
-    font-family: var(--font-mono);
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    white-space: nowrap;
-}
-
-.job-org {
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    margin: 0 0 0.6rem;
-}
-
-.job ul {
+.edu-degree {
     margin: 0;
+    color: var(--text-muted);
 }
 
 /* -------------------------
