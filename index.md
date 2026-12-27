@@ -12,7 +12,7 @@ layout: default
     platforms serving millions of players dependable.
   </p>
   <p class="hero-summary">
-    Newest project: <a href="https://github.com/shreyasgune/game-triage" target="_blank" rel="noopener"><strong>game-triage</strong></a>
+    Newest project: <a class="hero-project-link" href="https://github.com/shreyasgune/game-triage" target="_blank" rel="noopener">game-triage</a>
     — a game stack I break on purpose and triage back to healthy.
   </p>
   <div class="hero-actions">

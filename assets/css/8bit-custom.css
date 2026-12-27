@@ -283,6 +283,25 @@ html[data-theme="light"] .hero h1.hero-name {
     color: var(--text-muted);
 }
 
+/* the project name inside the hero sentence must stay bright on both themes */
+.hero-project-link {
+    color: var(--accent-strong, #c7f24f);
+    font-weight: 700;
+    border-bottom: 1px solid var(--accent, #8bbc0f);
+    text-shadow: 0 0 14px rgba(199, 242, 79, 0.35);
+}
+
+.hero-project-link:hover {
+    color: var(--heading, #b7e64b);
+    background-color: transparent;
+    border-bottom-color: var(--accent-strong, #c7f24f);
+}
+
+html[data-theme="light"] .hero-project-link {
+    color: var(--accent, #2d5016);
+    text-shadow: none;
+}
+
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
@@ -315,16 +334,24 @@ html[data-theme="light"] .hero h1.hero-name {
     transform: translateY(-2px);
 }
 
+.hero-actions a.is-primary,
+.hero-actions a.is-primary:hover {
+    color: var(--on-accent, #0b1207);
+}
+
+html[data-theme="light"] .hero-actions a.is-primary,
+html[data-theme="light"] .hero-actions a.is-primary:hover {
+    color: var(--on-accent, #ffffff);
+}
+
 .hero-actions a.is-primary {
-    background-color: var(--accent);
-    border-color: var(--accent);
-    color: var(--on-accent);
+    background-color: var(--accent, #8bbc0f);
+    border-color: var(--accent, #8bbc0f);
 }
 
 .hero-actions a.is-primary:hover {
-    background-color: var(--accent-strong);
-    border-color: var(--accent-strong);
-    color: var(--on-accent);
+    background-color: var(--accent-strong, #c7f24f);
+    border-color: var(--accent-strong, #c7f24f);
 }
 
 /* the headline link in the hero (game-triage) gets a little extra glow */
