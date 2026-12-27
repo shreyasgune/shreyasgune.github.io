@@ -13,7 +13,7 @@ layout: default
   </p>
   <p class="hero-summary">
     Newest project: <a class="hero-project-link" href="https://github.com/shreyasgune/game-triage" target="_blank" rel="noopener">game-triage</a>
-    — a game stack I break on purpose and triage back to healthy.
+    , a game stack I break on purpose and triage back to healthy.
   </p>
   <div class="hero-actions">
     <a class="is-primary is-feature-link" href="https://github.com/shreyasgune/game-triage" target="_blank" rel="noopener">
@@ -52,7 +52,7 @@ layout: default
 
 <div class="nes-container is-rounded">
   <h3>WHO AM I?</h3>
-  <p>Highly motivated professional with 9+ years of experience in cloud technologies, DevOps, and Site Reliability Engineering (SRE) — currently platform owner for Hearthstone and the Diablo franchise at Blizzard Entertainment (Xbox Game Studios, Microsoft).</p>
+  <p>Highly motivated professional with 9+ years of experience in cloud technologies, DevOps, and Site Reliability Engineering (SRE) , currently platform owner for Hearthstone and the Diablo franchise at Blizzard Entertainment (Xbox Game Studios, Microsoft).</p>
   <p>Deeply committed to project success with a genuine interest in outcomes.</p>
   <p>Strong ability to self-learn and acquire new skills for team objectives and personal development.</p>
   <div class="stat-grid">
@@ -98,7 +98,7 @@ layout: default
         <span>Diablo II</span>
       </li>
     </ul>
-    <p class="franchise-note"><small>Artwork © Blizzard Entertainment — shown for identification only.</small></p>
+    <p class="franchise-note"><small>Artwork © Blizzard Entertainment , shown for identification only.</small></p>
   </div>
 </div>
 
@@ -118,24 +118,24 @@ layout: default
   <div class="project-section">
     <div class="project-item is-feature" data-status="new">
       <a href="https://github.com/shreyasgune/game-triage" target="_blank" rel="noopener">game-triage</a>
-      <span class="project-note">A game stack running in Docker that I break on purpose and then triage back to healthy — signals, blast radius, root cause, fix, postmortem. This is where I practise, in public, the incident workflow I run for live games at work.</span>
+      <span class="project-note">A game stack running in Docker that I break on purpose and then triage back to healthy , signals, blast radius, root cause, fix, postmortem. This is where I practise, in public, the incident workflow I run for live games at work.</span>
       <span class="project-tags">Python · Docker · Linux · Observability · Incident Response</span>
     </div>
     <div class="project-item">
       <a href="https://github.com/shreyasgune/sgune-ai" target="_blank" rel="noopener">sgune-ai</a>
-      <span class="project-note">My AI/LLM workbench — ML built from scratch, MCP servers, RAG and model serving in one repo.</span>
+      <span class="project-note">My AI/LLM workbench , ML built from scratch, MCP servers, RAG and model serving in one repo.</span>
     </div>
     <div class="project-item">
       <a href="https://github.com/shreyasgune/sgune-ai/tree/main/mcp-server" target="_blank" rel="noopener">MCP Server</a>
       <span class="project-note">A Model Context Protocol server that puts a trained music-genre model in reach of any agent or editor.</span>
     </div>
     <div class="project-item">
-      <a href="https://github.com/shreyasgune/sgune-ai/tree/main/amp-cab-nn" target="_blank" rel="noopener">GuneAmp — Amp &amp; Cab Sim</a>
+      <a href="https://github.com/shreyasgune/sgune-ai/tree/main/amp-cab-nn" target="_blank" rel="noopener">GuneAmp , Amp &amp; Cab Sim</a>
       <span class="project-note">Neural network that models a guitar amp and cabinet impulse response, trained on real WAV captures.</span>
     </div>
     <div class="project-item">
       <a href="https://github.com/shreyasgune/sgune-ai/tree/main/rag-project" target="_blank" rel="noopener">RAG Project</a>
-      <span class="project-note">Retrieval-augmented generation over Kubernetes docs — a hosted vector pipeline and a fully local Ollama stack.</span>
+      <span class="project-note">Retrieval-augmented generation over Kubernetes docs , a hosted vector pipeline and a fully local Ollama stack.</span>
     </div>
   </div>
 </div>
@@ -150,7 +150,7 @@ layout: default
 ## ACTIVE PROJECTS
 
 <div class="nes-container is-rounded nes-8bit">
-  <h4>Active projects — shipping right now</h4>
+  <h4>Active projects , shipping right now</h4>
   <div class="project-section">
     <div class="project-item" data-status="new">
       <a href="https://github.com/shreyasgune/g-clone-voice" target="_blank" rel="noopener">G-Clone Voice</a>
@@ -446,7 +446,7 @@ layout: default
 ##  BANDS & MUSIC
 
 <div class="nes-container is-rounded">
-    <h3>My Bands — boopablesnoot</h3>
+    <h3>My Bands , boopablesnoot</h3>
     <p>Everything in this section is mine: <strong>boopablesnoot</strong> is the umbrella for the bands and music projects I write, record and release.</p>
     <div class="project-section">
         <div class="project-item" data-status="new"><a href="albumart/index.html">boopablesnoot Album Art</a></div>

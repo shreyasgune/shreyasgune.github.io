@@ -476,10 +476,8 @@ html[data-theme="light"] .hero-actions a.is-primary:hover {
     color: var(--text-muted);
 }
 
-/* leave room for the auto status badge */
-.project-item[data-status] {
-    padding-right: 3.5rem;
-}
+/* the auto status badge rides at the end of the title text, so it never
+   steals a column of the card from the headline */
 
 /* headline project (game-triage) spans the whole grid row */
 .project-item.is-feature {
@@ -536,17 +534,34 @@ html[data-theme="light"] .hero-actions a.is-primary:hover {
     background-color: var(--badge-coming);
 }
 
-.project-item[data-status="new"]::after {
+/* the status chip is an inline-block inside the title link, so it flows with
+   the headline text instead of overlaying the card in a reserved gutter */
+.project-item[data-status] > a::after {
+    display: inline-block;
+    margin-left: 0.5rem;
+    padding: 0.12rem 0.32rem;
+    font-family: var(--font-display);
+    font-size: 0.4rem;
+    line-height: 1.4;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 4px;
+    vertical-align: middle;
+    white-space: nowrap;
+    background-color: var(--badge-active);
+}
+
+.project-item[data-status="new"] > a::after {
     content: "NEW";
     background-color: var(--badge-new);
 }
 
-.project-item[data-status="active"]::after {
+.project-item[data-status="active"] > a::after {
     content: "ACTIVE";
     background-color: var(--badge-active);
 }
 
-.project-item[data-status="coming"]::after {
+.project-item[data-status="coming"] > a::after {
     content: "COMING";
     background-color: var(--badge-coming);
 }
