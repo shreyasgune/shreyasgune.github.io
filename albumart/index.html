@@ -1,48 +1,438 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>boopablesnoot album art</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>boopablesnoot — album art</title>
+  <meta name="description" content="Concept album art for fictitious records — 75 sleeves made between June and December 2023 by Shreyas Gune / boopablesnoot.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <p style="color: orange; font-style: italic; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
-            boopablesnoot album art collection
-        </p>
-        <p style="color: palegoldenrod; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
-            Between June 2023 and December 2023, I created concept art for fictitious records.
-        </p>
-        <p style="color: white; font-style: italic; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
-            There is a story and meaning behind each record sleeve and title.
-        </p>
-        <p>Atleast one of these is actually released as a 2 disc album</p>
-        <div class="image-box">
-            <img id="image-display" src="new_images/IMG_20230725_085409_924_cropped.jpg" alt="Image">
-        </div>
-        <div class="buttons">
-            <button onclick="prevImage()">Previous</button>
-            <button onclick="nextImage()">Next</button>
-        </div>
-        <div class="special-container">
-            <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
-                <a property="dct:title" rel="cc:attributionURL" href="https://shreyasgune.github.io/albumart/index.html">boopablesnoot Album Concept Artwork</a> by
-                <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://shreyasgune.github.io">Shreyas Gune / boobaplesnoot</a>
-                is licensed under
-                <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">
-                    Attribution-NonCommercial-ShareAlike 4.0 International
-                    <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1">
-                    <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1">
-                    <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1">
-                    <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1">
-                </a>
-            </p>
-        </div>
-    </div>
-    
+  <div class="wrap">
 
-    <script src="script.js"></script>
+    <nav class="topbar">
+      <a class="back" href="../index.html">← shreyasgune.github.io</a>
+      <span class="count">75 sleeves · 2023</span>
+    </nav>
+
+    <header class="intro">
+      <h1>boopablesnoot <span>album art</span></h1>
+      <p class="lede">
+        Between June 2023 and December 2023 I created concept art for fictitious records.
+        There is a story and meaning behind each record sleeve and title —
+        at least one of these is actually released as a 2 disc album.
+      </p>
+      <p class="hint">Click a sleeve to open it. Use ← → to flip through, Esc to close.</p>
+    </header>
+
+    <main>
+      <ul class="gallery">
+      <li>
+        <a class="tile" href="large/IMG_20230725_085409_924_cropped.webp" aria-label="Open album art 1 of 75">
+          <img src="thumbs/IMG_20230725_085409_924_cropped.webp" alt="Concept album sleeve artwork 1 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230725_085411_802_cropped.webp" aria-label="Open album art 2 of 75">
+          <img src="thumbs/IMG_20230725_085411_802_cropped.webp" alt="Concept album sleeve artwork 2 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230725_085413_336_cropped.webp" aria-label="Open album art 3 of 75">
+          <img src="thumbs/IMG_20230725_085413_336_cropped.webp" alt="Concept album sleeve artwork 3 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230727_093048_472_cropped.webp" aria-label="Open album art 4 of 75">
+          <img src="thumbs/IMG_20230727_093048_472_cropped.webp" alt="Concept album sleeve artwork 4 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230728_100234_248_cropped.webp" aria-label="Open album art 5 of 75">
+          <img src="thumbs/IMG_20230728_100234_248_cropped.webp" alt="Concept album sleeve artwork 5 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230729_100147_285_cropped.webp" aria-label="Open album art 6 of 75">
+          <img src="thumbs/IMG_20230729_100147_285_cropped.webp" alt="Concept album sleeve artwork 6 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230730_111229_881_cropped.webp" aria-label="Open album art 7 of 75">
+          <img src="thumbs/IMG_20230730_111229_881_cropped.webp" alt="Concept album sleeve artwork 7 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230806_093807_561_cropped.webp" aria-label="Open album art 8 of 75">
+          <img src="thumbs/IMG_20230806_093807_561_cropped.webp" alt="Concept album sleeve artwork 8 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230807_064747_728_cropped.webp" aria-label="Open album art 9 of 75">
+          <img src="thumbs/IMG_20230807_064747_728_cropped.webp" alt="Concept album sleeve artwork 9 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230808_070858_125_cropped.webp" aria-label="Open album art 10 of 75">
+          <img src="thumbs/IMG_20230808_070858_125_cropped.webp" alt="Concept album sleeve artwork 10 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230810_222440_556_cropped.webp" aria-label="Open album art 11 of 75">
+          <img src="thumbs/IMG_20230810_222440_556_cropped.webp" alt="Concept album sleeve artwork 11 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230813_203321_188_cropped.webp" aria-label="Open album art 12 of 75">
+          <img src="thumbs/IMG_20230813_203321_188_cropped.webp" alt="Concept album sleeve artwork 12 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230817_083135_635_cropped.webp" aria-label="Open album art 13 of 75">
+          <img src="thumbs/IMG_20230817_083135_635_cropped.webp" alt="Concept album sleeve artwork 13 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230822_093038_543_cropped.webp" aria-label="Open album art 14 of 75">
+          <img src="thumbs/IMG_20230822_093038_543_cropped.webp" alt="Concept album sleeve artwork 14 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230823_080647_096_cropped.webp" aria-label="Open album art 15 of 75">
+          <img src="thumbs/IMG_20230823_080647_096_cropped.webp" alt="Concept album sleeve artwork 15 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230914_064316_077_cropped.webp" aria-label="Open album art 16 of 75">
+          <img src="thumbs/IMG_20230914_064316_077_cropped.webp" alt="Concept album sleeve artwork 16 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230917_212352_124_cropped.webp" aria-label="Open album art 17 of 75">
+          <img src="thumbs/IMG_20230917_212352_124_cropped.webp" alt="Concept album sleeve artwork 17 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230922_170517_365_cropped.webp" aria-label="Open album art 18 of 75">
+          <img src="thumbs/IMG_20230922_170517_365_cropped.webp" alt="Concept album sleeve artwork 18 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230923_074139_059_cropped.webp" aria-label="Open album art 19 of 75">
+          <img src="thumbs/IMG_20230923_074139_059_cropped.webp" alt="Concept album sleeve artwork 19 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230924_093625_605_cropped.webp" aria-label="Open album art 20 of 75">
+          <img src="thumbs/IMG_20230924_093625_605_cropped.webp" alt="Concept album sleeve artwork 20 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230925_071328_303_cropped.webp" aria-label="Open album art 21 of 75">
+          <img src="thumbs/IMG_20230925_071328_303_cropped.webp" alt="Concept album sleeve artwork 21 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230926_080540_805_cropped.webp" aria-label="Open album art 22 of 75">
+          <img src="thumbs/IMG_20230926_080540_805_cropped.webp" alt="Concept album sleeve artwork 22 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230927_070614_739_cropped.webp" aria-label="Open album art 23 of 75">
+          <img src="thumbs/IMG_20230927_070614_739_cropped.webp" alt="Concept album sleeve artwork 23 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230928_072644_668_cropped.webp" aria-label="Open album art 24 of 75">
+          <img src="thumbs/IMG_20230928_072644_668_cropped.webp" alt="Concept album sleeve artwork 24 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20230929_092051_631_cropped.webp" aria-label="Open album art 25 of 75">
+          <img src="thumbs/IMG_20230929_092051_631_cropped.webp" alt="Concept album sleeve artwork 25 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231001_095209_582_cropped.webp" aria-label="Open album art 26 of 75">
+          <img src="thumbs/IMG_20231001_095209_582_cropped.webp" alt="Concept album sleeve artwork 26 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231002_070454_972_cropped.webp" aria-label="Open album art 27 of 75">
+          <img src="thumbs/IMG_20231002_070454_972_cropped.webp" alt="Concept album sleeve artwork 27 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231004_075142_185_cropped.webp" aria-label="Open album art 28 of 75">
+          <img src="thumbs/IMG_20231004_075142_185_cropped.webp" alt="Concept album sleeve artwork 28 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231005_093618_659_cropped.webp" aria-label="Open album art 29 of 75">
+          <img src="thumbs/IMG_20231005_093618_659_cropped.webp" alt="Concept album sleeve artwork 29 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231006_094318_224_cropped.webp" aria-label="Open album art 30 of 75">
+          <img src="thumbs/IMG_20231006_094318_224_cropped.webp" alt="Concept album sleeve artwork 30 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231007_094550_162_cropped.webp" aria-label="Open album art 31 of 75">
+          <img src="thumbs/IMG_20231007_094550_162_cropped.webp" alt="Concept album sleeve artwork 31 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231008_094711_819_cropped.webp" aria-label="Open album art 32 of 75">
+          <img src="thumbs/IMG_20231008_094711_819_cropped.webp" alt="Concept album sleeve artwork 32 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231009_073849_061_cropped.webp" aria-label="Open album art 33 of 75">
+          <img src="thumbs/IMG_20231009_073849_061_cropped.webp" alt="Concept album sleeve artwork 33 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231010_075216_173_cropped.webp" aria-label="Open album art 34 of 75">
+          <img src="thumbs/IMG_20231010_075216_173_cropped.webp" alt="Concept album sleeve artwork 34 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231011_071629_858_cropped.webp" aria-label="Open album art 35 of 75">
+          <img src="thumbs/IMG_20231011_071629_858_cropped.webp" alt="Concept album sleeve artwork 35 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231012_075107_944_cropped.webp" aria-label="Open album art 36 of 75">
+          <img src="thumbs/IMG_20231012_075107_944_cropped.webp" alt="Concept album sleeve artwork 36 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231013_072245_815_cropped.webp" aria-label="Open album art 37 of 75">
+          <img src="thumbs/IMG_20231013_072245_815_cropped.webp" alt="Concept album sleeve artwork 37 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231014_071829_176_cropped.webp" aria-label="Open album art 38 of 75">
+          <img src="thumbs/IMG_20231014_071829_176_cropped.webp" alt="Concept album sleeve artwork 38 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231015_064337_045_cropped.webp" aria-label="Open album art 39 of 75">
+          <img src="thumbs/IMG_20231015_064337_045_cropped.webp" alt="Concept album sleeve artwork 39 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231016_065728_668_cropped.webp" aria-label="Open album art 40 of 75">
+          <img src="thumbs/IMG_20231016_065728_668_cropped.webp" alt="Concept album sleeve artwork 40 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231017_083814_185_cropped.webp" aria-label="Open album art 41 of 75">
+          <img src="thumbs/IMG_20231017_083814_185_cropped.webp" alt="Concept album sleeve artwork 41 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231018_083115_208_cropped.webp" aria-label="Open album art 42 of 75">
+          <img src="thumbs/IMG_20231018_083115_208_cropped.webp" alt="Concept album sleeve artwork 42 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231019_081541_416_cropped.webp" aria-label="Open album art 43 of 75">
+          <img src="thumbs/IMG_20231019_081541_416_cropped.webp" alt="Concept album sleeve artwork 43 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231020_062859_538_cropped.webp" aria-label="Open album art 44 of 75">
+          <img src="thumbs/IMG_20231020_062859_538_cropped.webp" alt="Concept album sleeve artwork 44 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231021_080146_658_cropped.webp" aria-label="Open album art 45 of 75">
+          <img src="thumbs/IMG_20231021_080146_658_cropped.webp" alt="Concept album sleeve artwork 45 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231022_090623_847_cropped.webp" aria-label="Open album art 46 of 75">
+          <img src="thumbs/IMG_20231022_090623_847_cropped.webp" alt="Concept album sleeve artwork 46 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231023_070251_286_cropped.webp" aria-label="Open album art 47 of 75">
+          <img src="thumbs/IMG_20231023_070251_286_cropped.webp" alt="Concept album sleeve artwork 47 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231024_095307_301_cropped.webp" aria-label="Open album art 48 of 75">
+          <img src="thumbs/IMG_20231024_095307_301_cropped.webp" alt="Concept album sleeve artwork 48 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231025_091934_656_cropped.webp" aria-label="Open album art 49 of 75">
+          <img src="thumbs/IMG_20231025_091934_656_cropped.webp" alt="Concept album sleeve artwork 49 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231026_075900_902_cropped.webp" aria-label="Open album art 50 of 75">
+          <img src="thumbs/IMG_20231026_075900_902_cropped.webp" alt="Concept album sleeve artwork 50 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231027_092002_357_cropped.webp" aria-label="Open album art 51 of 75">
+          <img src="thumbs/IMG_20231027_092002_357_cropped.webp" alt="Concept album sleeve artwork 51 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231028_095933_152_cropped.webp" aria-label="Open album art 52 of 75">
+          <img src="thumbs/IMG_20231028_095933_152_cropped.webp" alt="Concept album sleeve artwork 52 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231030_084843_772_cropped.webp" aria-label="Open album art 53 of 75">
+          <img src="thumbs/IMG_20231030_084843_772_cropped.webp" alt="Concept album sleeve artwork 53 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231031_082350_922_cropped.webp" aria-label="Open album art 54 of 75">
+          <img src="thumbs/IMG_20231031_082350_922_cropped.webp" alt="Concept album sleeve artwork 54 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231101_081249_853_cropped.webp" aria-label="Open album art 55 of 75">
+          <img src="thumbs/IMG_20231101_081249_853_cropped.webp" alt="Concept album sleeve artwork 55 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231102_091732_594_cropped.webp" aria-label="Open album art 56 of 75">
+          <img src="thumbs/IMG_20231102_091732_594_cropped.webp" alt="Concept album sleeve artwork 56 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231103_072858_045_cropped.webp" aria-label="Open album art 57 of 75">
+          <img src="thumbs/IMG_20231103_072858_045_cropped.webp" alt="Concept album sleeve artwork 57 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231104_065507_292_cropped.webp" aria-label="Open album art 58 of 75">
+          <img src="thumbs/IMG_20231104_065507_292_cropped.webp" alt="Concept album sleeve artwork 58 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231105_070414_192_cropped.webp" aria-label="Open album art 59 of 75">
+          <img src="thumbs/IMG_20231105_070414_192_cropped.webp" alt="Concept album sleeve artwork 59 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231106_072124_051_cropped.webp" aria-label="Open album art 60 of 75">
+          <img src="thumbs/IMG_20231106_072124_051_cropped.webp" alt="Concept album sleeve artwork 60 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231107_065457_987_cropped.webp" aria-label="Open album art 61 of 75">
+          <img src="thumbs/IMG_20231107_065457_987_cropped.webp" alt="Concept album sleeve artwork 61 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231108_070245_210_cropped.webp" aria-label="Open album art 62 of 75">
+          <img src="thumbs/IMG_20231108_070245_210_cropped.webp" alt="Concept album sleeve artwork 62 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231109_074447_616_cropped.webp" aria-label="Open album art 63 of 75">
+          <img src="thumbs/IMG_20231109_074447_616_cropped.webp" alt="Concept album sleeve artwork 63 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231110_073753_768_cropped.webp" aria-label="Open album art 64 of 75">
+          <img src="thumbs/IMG_20231110_073753_768_cropped.webp" alt="Concept album sleeve artwork 64 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231111_092709_715_cropped.webp" aria-label="Open album art 65 of 75">
+          <img src="thumbs/IMG_20231111_092709_715_cropped.webp" alt="Concept album sleeve artwork 65 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231112_091439_705_cropped.webp" aria-label="Open album art 66 of 75">
+          <img src="thumbs/IMG_20231112_091439_705_cropped.webp" alt="Concept album sleeve artwork 66 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231113_071402_123_cropped.webp" aria-label="Open album art 67 of 75">
+          <img src="thumbs/IMG_20231113_071402_123_cropped.webp" alt="Concept album sleeve artwork 67 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231114_072121_124_cropped.webp" aria-label="Open album art 68 of 75">
+          <img src="thumbs/IMG_20231114_072121_124_cropped.webp" alt="Concept album sleeve artwork 68 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231115_071258_725_cropped.webp" aria-label="Open album art 69 of 75">
+          <img src="thumbs/IMG_20231115_071258_725_cropped.webp" alt="Concept album sleeve artwork 69 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231116_070501_646_cropped.webp" aria-label="Open album art 70 of 75">
+          <img src="thumbs/IMG_20231116_070501_646_cropped.webp" alt="Concept album sleeve artwork 70 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231117_071816_384_cropped.webp" aria-label="Open album art 71 of 75">
+          <img src="thumbs/IMG_20231117_071816_384_cropped.webp" alt="Concept album sleeve artwork 71 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231119_081507_195_cropped.webp" aria-label="Open album art 72 of 75">
+          <img src="thumbs/IMG_20231119_081507_195_cropped.webp" alt="Concept album sleeve artwork 72 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231123_111007_676_cropped.webp" aria-label="Open album art 73 of 75">
+          <img src="thumbs/IMG_20231123_111007_676_cropped.webp" alt="Concept album sleeve artwork 73 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231215_105751_368_cropped.webp" aria-label="Open album art 74 of 75">
+          <img src="thumbs/IMG_20231215_105751_368_cropped.webp" alt="Concept album sleeve artwork 74 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="large/IMG_20231219_164807_613_cropped.webp" aria-label="Open album art 75 of 75">
+          <img src="thumbs/IMG_20231219_164807_613_cropped.webp" alt="Concept album sleeve artwork 75 of 75" width="480" height="318" loading="lazy" decoding="async">
+        </a>
+      </li>
+      </ul>
+    </main>
+
+    <footer class="site-foot">
+      <p class="cc">
+        <a href="../index.html">boopablesnoot Album Concept Artwork</a> by
+        <a href="../index.html">Shreyas Gune / boopablesnoot</a>
+        is licensed under
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">
+          Attribution-NonCommercial-ShareAlike 4.0 International
+          <img class="cc-icon" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC">
+          <img class="cc-icon" src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY">
+          <img class="cc-icon" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="NC">
+          <img class="cc-icon" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA">
+        </a>
+      </p>
+    </footer>
+
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Album art viewer">
+    <button class="lb-btn lb-close" type="button" data-lb="close" aria-label="Close (Esc)">✕</button>
+    <button class="lb-btn lb-prev" type="button" data-lb="prev" aria-label="Previous sleeve (left arrow)">‹</button>
+    <figure class="lb-figure">
+      <img id="lb-image" alt="">
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" data-lb="next" aria-label="Next sleeve (right arrow)">›</button>
+  </dialog>
+
+  <script src="gallery.js"></script>
 </body>
 </html>
