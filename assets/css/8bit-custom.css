@@ -752,6 +752,10 @@ code {
     border-top: 2px solid var(--border-soft);
 }
 
+.site-footer p { margin: 0 0 0.5rem; }
+
+.site-footer-license { opacity: 0.75; }
+
 .site-footer a { border-bottom-color: transparent; }
 
 /* -------------------------
