@@ -169,7 +169,8 @@ p { margin: 0 0 1rem; }
 ul, ol { margin: 0 0 1rem; padding-left: 1.35rem; }
 li { margin: 0.35rem 0; }
 
-strong { font-weight: 700; }
+/* emphasis must read as emphasis on the dark page, not sit at body brightness */
+strong { font-weight: 700; color: var(--accent-strong); }
 small { font-size: 0.85rem; }
 
 /* -------------------------

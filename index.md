@@ -116,7 +116,6 @@ layout: default
 
 <div class="nes-container is-rounded">
   <h3>LEADERSHIP &amp; IMPACT</h3>
-  <p>Drawn from 5 annual performance reviews (2021 → FY26). Rated <strong>High / Above Target / Ahead of the Game</strong> , the top band , in the most recent cycle, with my manager's direction for next year being to <em>"guide the project, without the need to be hands to keyboard technically."</em></p>
   <div class="project-section">
     <div class="project-item is-feature">
       <strong>$1.2M saved in FY26 , the cost program that pays for itself</strong>
@@ -143,7 +142,7 @@ layout: default
       <span class="project-note">Remediated 3 exposed-credential tickets and rotated an AWS key live for 3,000+ days , closing 3 more tickets as a side effect, 6 total , rolled Microsoft Defender for Endpoint across the Hearthstone and Diablo Legacy VM fleets, and patched high-severity Jinja and Protobuf CVEs.</span>
     </div>
   </div>
-  <h4>What my managers wrote</h4>
+  <h4>What my leadership expressed</h4>
   <ul>
     <li><em>"You have an amazing ability to influence others, and collaborate with other engineers , not only super effective, but also infectious, and sets the standard for Diablo and Hearthstone Franchise SRE."</em> , FY26 review</li>
     <li><em>"This project will be the first legacy team to integrate, and would be an excellent place to focus energy to guide the project, without the need to be hands to keyboard technically."</em> , FY26 review</li>
@@ -239,6 +238,42 @@ layout: default
     <li><a href="https://github.com/shreyasgune/promfana/blob/main/promql-alert-compendium.md">PROMQL and Alerts Compendium</a></li>
     <li><a href="https://github.com/shreyasgune/promfana/tree/main/learning">Prometheus Query Language Lab</a></li>
   </ul>
+</div>
+
+---
+
+## CONFERENCE TECH TALK
+<div class="nes-container is-rounded">
+    <h4>FutureStack 2019</h4>
+    <div class="project-item"><a href="https://docs.google.com/presentation/d/e/2PACX-1vR56Tx58_-J7cBTfjZEldkL1wTg1iPHFsZyQERFYxw3-79q1ZOZPn1v255wNOth9wa18ighj40Xzkl_/pub?start=true&loop=true&delayms=10000">📊 Slides</a></div>
+</div>
+
+## DOCUMENTATION
+<div class="nes-container is-rounded">
+    <div class="project-section">
+        <div class="project-item"><a href="docs/SLO_Worksheet.docx">SLO Worksheet</a></div>
+        <div class="project-item"><a href="docs/post-mortem-overview.pdf">Postmortem Overviews</a></div>
+        <div class="project-item"><a href="docs/notes/sgune_kube_notes.pdf">Handwritten Kubernetes Notes</a></div>
+        <div class="project-item"><a href="docs/Customer%20Engagement%20Experience.pdf">Customer Engagement Experience</a></div>
+        <div class="project-item"><a href="docs/devteam_onboarding.pdf">Dev Team Onboarding</a></div>
+    </div>
+</div>
+
+---
+
+##  KEY FOCUS AREAS
+
+<div class="nes-container is-rounded">
+    <p><a href="docs/key_focus_areas.html" class="nes-btn is-primary" style="display: inline-block;"> Learn More</a></p>
+    <ul>
+        <li>Efficient and Secure Software Execution</li>
+        <li>Security</li>
+        <li>Cost Optimization</li>
+        <li>Business Value Orientation</li>
+        <li>Service Design</li>
+        <li>Instrumentation and Maintenance</li>
+        <li>Reliability and Feature Balance</li>
+    </ul>
 </div>
 
 ---
@@ -413,40 +448,6 @@ layout: default
 ---
 
 #  NOTES & PRACTICES
-
-## CONFERENCE TECH TALK
-<div class="nes-container is-rounded">
-    <h4>FutureStack 2019</h4>
-    <div class="project-item"><a href="https://docs.google.com/presentation/d/e/2PACX-1vR56Tx58_-J7cBTfjZEldkL1wTg1iPHFsZyQERFYxw3-79q1ZOZPn1v255wNOth9wa18ighj40Xzkl_/pub?start=true&loop=true&delayms=10000">📊 Slides</a></div>
-</div>
-
-## DOCUMENTATION
-<div class="nes-container is-rounded">
-    <div class="project-section">
-        <div class="project-item"><a href="docs/SLO_Worksheet.docx">SLO Worksheet</a></div>
-        <div class="project-item"><a href="docs/post-mortem-overview.pdf">Postmortem Overviews</a></div>
-        <div class="project-item"><a href="docs/notes/sgune_kube_notes.pdf">Handwritten Kubernetes Notes</a></div>
-        <div class="project-item"><a href="docs/Customer%20Engagement%20Experience.pdf">Customer Engagement Experience</a></div>
-        <div class="project-item"><a href="docs/devteam_onboarding.pdf">Dev Team Onboarding</a></div>
-    </div>
-</div>
-
----
-
-##  KEY FOCUS AREAS
-
-<div class="nes-container is-rounded">
-    <p><a href="docs/key_focus_areas.html" class="nes-btn is-primary" style="display: inline-block;"> Learn More</a></p>
-    <ul>
-        <li>Efficient and Secure Software Execution</li>
-        <li>Security</li>
-        <li>Cost Optimization</li>
-        <li>Business Value Orientation</li>
-        <li>Service Design</li>
-        <li>Instrumentation and Maintenance</li>
-        <li>Reliability and Feature Balance</li>
-    </ul>
-</div>
 
 ##  AREAS OF FOCUS FOR MITIGATION
 
