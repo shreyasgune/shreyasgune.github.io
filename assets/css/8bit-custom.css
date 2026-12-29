@@ -494,6 +494,15 @@ html[data-theme="light"] .hero-actions a.is-primary:hover {
     color: var(--heading);
 }
 
+/* feature cards that lead with a <strong> headline instead of a link */
+.project-item.is-feature > strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    line-height: 1.7;
+    color: var(--heading);
+}
+
 .project-tags {
     display: block;
     margin-top: 0.6rem;

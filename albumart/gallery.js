@@ -1,4 +1,4 @@
-/* boopablesnoot album art — gallery lightbox
+/* boopablesnoot album art , gallery lightbox
    Tiles are plain links, so the gallery still works without JS. */
 (function () {
     'use strict';

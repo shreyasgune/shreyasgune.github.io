@@ -7,9 +7,10 @@ layout: default
   <h1 class="hero-name">Shreyas Gune</h1>
   <p class="hero-tagline">Senior Site Reliability Engineer</p>
   <p class="hero-summary">
-    Senior SRE with 9+ years across gaming and live services. I keep complex incidents moving,
-    run post-incident reviews, and build the observability, SLI/SLO and AI/LLM tooling that keeps
-    platforms serving millions of players dependable.
+    Platform owner for Hearthstone and the Diablo franchise at Blizzard (Xbox Game Studios).
+    9+ years across cloud, DevOps and SRE, 5+ of them owning live, revenue-generating game platforms ,
+    leading cost, reliability and migration programs, and packaging each one into a playbook the
+    next team can run without me.
   </p>
   <p class="hero-summary">
     Newest project: <a class="hero-project-link" href="https://github.com/shreyasgune/game-triage" target="_blank" rel="noopener">game-triage</a>
@@ -52,9 +53,8 @@ layout: default
 
 <div class="nes-container is-rounded">
   <h3>WHO AM I?</h3>
-  <p>Highly motivated professional with 9+ years of experience in cloud technologies, DevOps, and Site Reliability Engineering (SRE) , currently platform owner for Hearthstone and the Diablo franchise at Blizzard Entertainment (Xbox Game Studios, Microsoft).</p>
-  <p>Deeply committed to project success with a genuine interest in outcomes.</p>
-  <p>Strong ability to self-learn and acquire new skills for team objectives and personal development.</p>
+  <p>Senior Site Reliability Engineer and <strong>platform owner for Hearthstone and the Diablo franchise</strong> at Blizzard Entertainment (Xbox Game Studios, Microsoft). 9+ years in cloud, DevOps and SRE; 5+ years owning live platforms that carry player traffic and revenue every day.</p>
+  <p>I lead programs rather than tickets: agree the value with stakeholders first, do the maths before the migration, then hand over runbooks and receivers so the work keeps paying off after I step away.</p>
   <div class="stat-grid">
     <div class="stat">
       <span class="stat-value">9+ yrs</span>
@@ -63,6 +63,18 @@ layout: default
     <div class="stat">
       <span class="stat-value">$2M+</span>
       <span class="stat-label">Annual cloud savings delivered</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value">$1.2M</span>
+      <span class="stat-label">Saved in FY26 alone: 399 instances cut, 32.4% of the fleet</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value">6 titles</span>
+      <span class="stat-label">Live platforms owned, 4 partner teams</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value">$800 → $0.06</span>
+      <span class="stat-label">Annual cost of a live status page after bare metal → Kubernetes (99% cut)</span>
     </div>
     <div class="stat">
       <span class="stat-value">76%</span>
@@ -100,6 +112,43 @@ layout: default
     </ul>
     <p class="franchise-note"><small>Artwork © Blizzard Entertainment , shown for identification only.</small></p>
   </div>
+</div>
+
+<div class="nes-container is-rounded">
+  <h3>LEADERSHIP &amp; IMPACT</h3>
+  <p>Drawn from 5 annual performance reviews (2021 → FY26). Rated <strong>High / Above Target / Ahead of the Game</strong> , the top band , in the most recent cycle, with my manager's direction for next year being to <em>"guide the project, without the need to be hands to keyboard technically."</em></p>
+  <div class="project-section">
+    <div class="project-item is-feature">
+      <strong>$1.2M saved in FY26 , the cost program that pays for itself</strong>
+      <span class="project-note">Hearthstone CN Alicloud rightsizing: 399 instances decommissioned , 32.4% of the fleet (~1,231 → ~832) , worth $100,348/month, <strong>$1.2M a year</strong>, or ~$252 per instance removed per month. A single initiative, in a single year.</span>
+    </div>
+    <div class="project-item">
+      <strong>First title through a platform migration</strong>
+      <span class="project-note">Co-led Hearthstone as the first title migrated off the legacy stack to the new one, then packaged the whole thing , dashboards, alerting thresholds, self-service runbooks, CI/CD automation , into a playbook formally handed to the wider SRE org for every remaining title.</span>
+    </div>
+    <div class="project-item">
+      <strong>Built myself out of the critical path</strong>
+      <span class="project-note">Runbooks let Live Ops triage patch and content releases without SRE; the top recurring support cases are automated; dead-VM revival, config safe-guards, fork sync and auto-merge removed recurring toil; a 1-page incident report became the standard comms pattern.</span>
+    </div>
+    <div class="project-item">
+      <strong>Mentored 3 engineers into independent owners</strong>
+      <span class="project-note">Mentored three engineers onto the Diablo Legacy and Hearthstone stacks, wrote the onboarding and self-service automation they could own themselves, reviewed colleagues' proposals, and presented a RAG/LLM session to the wider org.</span>
+    </div>
+    <div class="project-item">
+      <strong>Influence across 4 partner teams</strong>
+      <span class="project-note">Work spanned Hearthstone, Diablo Immortal, Diablo Legacy and V-Team: raised Guardian monitoring gaps with the owning team, found a bad config during a CN connectivity investigation for BGS, and independently took LLM text scrubbing to Security and AI Governance , a company-wide initiative.</span>
+    </div>
+    <div class="project-item">
+      <strong>Security treated as a first-class concern</strong>
+      <span class="project-note">Remediated 3 exposed-credential tickets and rotated an AWS key live for 3,000+ days , closing 3 more tickets as a side effect, 6 total , rolled Microsoft Defender for Endpoint across the Hearthstone and Diablo Legacy VM fleets, and patched high-severity Jinja and Protobuf CVEs.</span>
+    </div>
+  </div>
+  <h4>What my managers wrote</h4>
+  <ul>
+    <li><em>"You have an amazing ability to influence others, and collaborate with other engineers , not only super effective, but also infectious, and sets the standard for Diablo and Hearthstone Franchise SRE."</em> , FY26 review</li>
+    <li><em>"This project will be the first legacy team to integrate, and would be an excellent place to focus energy to guide the project, without the need to be hands to keyboard technically."</em> , FY26 review</li>
+    <li><em>"I can see how folks are eager to work with Shreyas, and can see leadership opportunities in his future."</em> , 2021 review</li>
+  </ul>
 </div>
 
 <div class="nes-container is-rounded">
@@ -142,7 +191,8 @@ layout: default
 
 <div class="nes-container is-rounded">
   <h3>CAREER OBJECTIVE</h3>
-  <p>To lead the design, automation, and management of scalable, secure, and cost-efficient cloud-based applications, driving operational excellence through proactive monitoring and innovative DevOps practices.</p>
+  <p>To move into engineering management , owning the roadmap, the budget and the people. I already do the parts of that job that come before the title: setting direction, earning stakeholder buy-in, delegating behind a written plan, making the cost case, and producing the documentation that lets someone else carry it on.</p>
+  <p>The evidence so far: <strong>$2M+</strong> in annual cloud savings, the <strong>first title</strong> migrated onto a new platform , with the playbook handed to the entire SRE org , and <strong>3 engineers</strong> mentored into independent owners.</p>
 </div>
 
 ---
